@@ -1,0 +1,32 @@
+{
+  "product_id": "YOUR_PRODUCT_ID",
+  "promotion_id": "YOUR_PROMOTION_ID",
+  "title": "商品名称（用于通知标题）",
+  "share_url": "https://v.douyin.com/xxxxxxxx/",
+  "url": "https://haohuo.jinritemai.com/aweme/v2/shop/promotion/pack/h5/?product_id=...&promotion_id=...&a_bogus=...",
+  "body": "product_id=...&promotion_id=...&其他表单字段",
+  "cookie": "ttwid=...; s_v_web_id=...",
+  "poll_interval": 15,
+  "alert": {
+    "email": {
+      "enabled": false,
+      "server": "smtp.qq.com",
+      "port": 465,
+      "ssl": true,
+      "from": "you@qq.com",
+      "auth_code": "YOUR_SMTP_AUTH_CODE",
+      "to": "you@qq.com"
+    },
+    "q3": {
+      "enabled": false,
+      "q3_url": "http://127.0.0.1:3008/api",
+      "to_wxid": "YOUR_GROUP_ID@chatroom",
+      "robot_wxid": ""
+    },
+    "pushplus": {
+      "enabled": true,
+      "token": "YOUR_PUSHPLUS_TOKEN",
+      "image": ""
+    }
+  }
+}
